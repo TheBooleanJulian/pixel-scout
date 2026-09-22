@@ -7,7 +7,7 @@
 ![Electron](https://img.shields.io/badge/-Electron-47848F?logo=electron&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black)
 ![HTML](https://img.shields.io/badge/-HTML-E34F26?logo=html5&logoColor=white)
-![License](https://img.shields.io/badge/license-MIT-00D4C8.svg)
+![License](https://img.shields.io/badge/license-AGPLv3%20%2B%20Commercial-00D4C8.svg)
 
 </div>
 
@@ -35,6 +35,10 @@ Pixel Scout is a lightweight Electron desktop app that lets you sample colors fr
 | Interface | Single-file HTML + JavaScript |
 | Entry point | `main.js` (Electron main) + `preload.js` |
 | Launch helpers | `start.bat` (Windows), `start.sh` (Unix), `launch.vbs` (silent Windows launch) |
+
+## Screenshots
+
+_Screenshots coming soon._
 
 ## Quick Start
 
@@ -75,7 +79,10 @@ pixel-scout/
 
 ## License
 
-MIT
+This project is dual licensed.
+
+- Community Edition — [GNU Affero General Public License v3 (AGPLv3)](LICENSE). Free to use, modify, and self-host. If you distribute a modified version or run it as a network service, you must make the corresponding source available.
+- Commercial License — for organisations that want to embed, modify, or distribute this software without AGPLv3's obligations. See [COMMERCIAL-LICENSE.md](COMMERCIAL-LICENSE.md).
 
 ---
 
