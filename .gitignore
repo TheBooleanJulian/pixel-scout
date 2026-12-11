@@ -1,1 +1,3 @@
 node_modules/
+# Google Drive / Windows folder metadata, never commit
+desktop.ini
