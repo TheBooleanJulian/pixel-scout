@@ -40,7 +40,9 @@ Pixel Scout is a lightweight Electron desktop app that lets you sample colors fr
 
 ## Screenshots
 
-_Screenshots coming soon._
+Overlay window shown over a sample picture.
+
+![Overlay with the magnifier, colour code, RGB bars and brightness values](docs/screenshots/overlay.png)
 
 ## Quick Start
 
